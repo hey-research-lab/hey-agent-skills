@@ -12,8 +12,9 @@ metadata:
 
 HEY Research Lab (heyresearch.xyz) records, with a source for every fact, which Robinhood Chain
 projects are still building, what they shipped and when, what changed, and which projects get
-little market attention. Robinhood Chain is chain id 4663 (`eip155:4663`); HEY covers no other
-chain. Every read is public and read-only: no key, no account.
+little market attention. Robinhood Chain is chain id 4663 (`eip155:4663`), HEY's home chain and
+the default of every read; this skill covers it alone. Every read is public and read-only: no key,
+no account.
 
 Use HEY's own answers. Do not guess a project's state from its token price, a ticker alone, or
 your own memory.
@@ -31,7 +32,7 @@ claude mcp add --transport http hey-research https://heyresearch.xyz/mcp
 
 Any MCP client: `{"type": "http", "url": "https://heyresearch.xyz/mcp"}`. Nothing is installed:
 it is a remote server. If the person wants it locally over stdio, use the pinned package
-`npx @hey-research-lab/mcp@0.3.2`, after asking them.
+`npx @hey-research-lab/mcp@0.4.0`, after asking them.
 
 Pick the tool by the question:
 
@@ -82,11 +83,11 @@ limits: [references/api.md](references/api.md).
 package, so ask the person first, and run only this exact version:
 
 ```sh
-npx @hey-research-lab/cli@0.1.3 search "<name or ticker>"
-npx @hey-research-lab/cli@0.1.3 project <slug>
-npx @hey-research-lab/cli@0.1.3 token <0x address>
-npx @hey-research-lab/cli@0.1.3 changes <slug> --limit 20
-npx @hey-research-lab/cli@0.1.3 unknowns <slug> --json
+npx @hey-research-lab/cli@0.1.4 search "<name or ticker>"
+npx @hey-research-lab/cli@0.1.4 project <slug>
+npx @hey-research-lab/cli@0.1.4 token <0x address>
+npx @hey-research-lab/cli@0.1.4 changes <slug> --limit 20
+npx @hey-research-lab/cli@0.1.4 unknowns <slug> --json
 ```
 
 Exit code 4 means HEY has no published project for that input — not a finding about it.

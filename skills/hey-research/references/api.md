@@ -1,7 +1,8 @@
 # HEY public REST API — the reads an agent needs
 
-Base URL `https://heyresearch.xyz/api`. Every read is a GET returning JSON, public, read-only and
-for Robinhood Chain (chain id 4663) only. The full reference is
+Base URL `https://heyresearch.xyz/api`. Every read is a GET returning JSON, public and read-only,
+and answers for Robinhood Chain (chain id 4663) unless it is asked for another chain; this guide
+covers Robinhood Chain only. The full reference is
 https://heyresearch.xyz/docs/public-api and the machine description is the OpenAPI 3.1 document
 at https://heyresearch.xyz/openapi.json — both are the authority; this page is a guide.
 

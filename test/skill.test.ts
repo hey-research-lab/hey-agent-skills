@@ -327,7 +327,7 @@ describe('REST paths named in the skill exist in the published OpenAPI document'
 });
 
 describe('CLI commands named in the skill exist in @hey-research-lab/cli', () => {
-  // The commands of @hey-research-lab/cli 0.1.3 (https://github.com/hey-research-lab/hey-cli).
+  // The commands of @hey-research-lab/cli 0.1.4 (https://github.com/hey-research-lab/hey-cli).
   const COMMANDS = new Set([
     'project',
     'research',

@@ -20,9 +20,10 @@ them.
 
 ## Why Robinhood Chain only
 
-HEY researches Robinhood Chain (chain id 4663, `eip155:4663`) and no other chain. The skill tells
-the agent so; HEY's API answers another chain with `unsupported_chain` (or `invalid_request` on the
-agent contract), and the skill never suggests otherwise.
+The skill covers Robinhood Chain (chain id 4663, `eip155:4663`), HEY's home chain and the default
+of every read. HEY also publishes Base builders (chain 8453), which a few API reads and MCP tools
+serve only when a caller asks for that chain; the skill does not teach those reads. The agent
+contract answers for Robinhood Chain only (`invalid_request` for anything else).
 
 ## Install
 
