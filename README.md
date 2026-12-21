@@ -21,9 +21,11 @@ them.
 ## Why Robinhood Chain only
 
 The skill covers Robinhood Chain (chain id 4663, `eip155:4663`), HEY's home chain and the default
-of every read. HEY also publishes builders on Base (chain 8453), Ethereum (1), BNB Smart Chain (56) and
-Elysium (99901) on its site; a few API reads and MCP tools serve Base and Ethereum only when a caller asks
-for that chain, and the skill does not teach those reads. The agent
+of every read. HEY's website also publishes builders on six more chains, each counted on its own:
+Base (chain 8453), Ethereum (1), BNB Smart Chain (56), Elysium (99901), Algorand and Solana. The API,
+MCP server, SDK, webhooks and datasets answer for Base, Ethereum, BNB Smart Chain and Elysium only when
+a caller asks with `chain=`; Algorand and Solana are on the website only. The skill does not teach
+those reads, and every default stays Robinhood Chain. The agent
 contract answers for Robinhood Chain only (`invalid_request` for anything else).
 
 ## Install
